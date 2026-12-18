@@ -244,13 +244,14 @@ ProteomeXchange Consortium via the PRIDE partner repository.
 **PRIDE accession:** [PXD086982](http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD086982)
 (one complete submission covering every experiment of the paper).
 
-The analysis code together with the consolidated AnnData objects (`results/`)
-needed to reproduce the figures is archived on Zenodo: **DOI [10.5281/zenodo.25377215](https://doi.org/10.5281/zenodo.25377215)**
-(concept DOI 10.5281/zenodo.20517731 resolves to the latest version).
+The consolidated AnnData objects (`results/`) needed to reproduce the figures are
+archived on Zenodo: **DOI [10.5281/zenodo.25377215](https://doi.org/10.5281/zenodo.25377215)**.
 The record holds the processed files one by one, named after their path in this
 repository with `/` replaced by `__` (`data/deposit/MANIFEST.csv`, column `remote_name`,
-gives each file's name on the record), plus `HIP-MS_code_<commit>.zip`, this repository
-at the commit that produced the figures. (The `results/` objects are gitignored here.)
+gives each file's name on the record). The `results/` objects are gitignored here.
+
+This repository itself is archived on Zenodo with each release:
+**DOI [10.5281/zenodo.25379171](https://doi.org/10.5281/zenodo.25379171)** (v1.0, the accepted version).
 
 Two routes:
 
