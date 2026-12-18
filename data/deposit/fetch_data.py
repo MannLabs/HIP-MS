@@ -12,12 +12,12 @@ row's remote_name (the manifest path with '/' replaced by '__'), or from the PRI
 in the `accession` column, where it is stored under its manifest basename. The processed
 tier is on Zenodo, the search tier on PRIDE.
 """
-import argparse, csv, hashlib, shutil, sys, urllib.request
+import argparse, csv, hashlib, shutil, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = ROOT / 'data' / 'deposit' / 'MANIFEST.csv'
-ZENODO_RECORD = '24003650'    # DOI 10.5281/zenodo.24003650 -> https://zenodo.org/records/24003650/files/<name>?download=1
+ZENODO_RECORD = '25377215'    # DOI 10.5281/zenodo.25377215 -> https://zenodo.org/records/25377215/files/<name>?download=1
 PRIDE_FTP = 'https://ftp.pride.ebi.ac.uk/pride/data/archive'   # + /YYYY/MM/PXD... is resolved via the API
 
 
@@ -49,6 +49,20 @@ def pride_url(accession, rel):
     sys.exit(f'{name} not found in {accession}')
 
 
+def retrieve(url, dst, tries=8):
+    """Download url to dst; the repositories throttle rapid requests (HTTP 429), so wait and retry."""
+    for attempt in range(tries):
+        try:
+            urllib.request.urlretrieve(url, dst)
+            return
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == tries - 1:
+                raise
+            wait = int(e.headers.get('Retry-After') or 60) + 1
+            print(f'rate limited, waiting {wait} s', file=sys.stderr)
+            time.sleep(wait)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--tier', choices=['processed', 'search'], required=True)
@@ -72,7 +86,7 @@ def main():
         else:
             url = zenodo_url(r.get('remote_name') or r['path'].replace('/', '__')) if r['repository'] == 'Zenodo' else pride_url(r['accession'], r['path'])
             print('download', url, file=sys.stderr)
-            urllib.request.urlretrieve(url, dst)
+            retrieve(url, dst)
         if r['sha256'] and sha256(dst) != r['sha256']:
             sys.exit(f'checksum mismatch: {r["path"]}')
         print('placed  ', r['path'])

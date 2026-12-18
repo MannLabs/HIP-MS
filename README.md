@@ -245,7 +245,7 @@ ProteomeXchange Consortium via the PRIDE partner repository.
 (one complete submission covering every experiment of the paper).
 
 The analysis code together with the consolidated AnnData objects (`results/`)
-needed to reproduce the figures is archived on Zenodo: **DOI [10.5281/zenodo.24003650](https://doi.org/10.5281/zenodo.24003650)**
+needed to reproduce the figures is archived on Zenodo: **DOI [10.5281/zenodo.25377215](https://doi.org/10.5281/zenodo.25377215)**
 (concept DOI 10.5281/zenodo.20517731 resolves to the latest version).
 The record holds the processed files one by one, named after their path in this
 repository with `/` replaced by `__` (`data/deposit/MANIFEST.csv`, column `remote_name`,
