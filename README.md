@@ -126,7 +126,7 @@ Notebooks walk up the directory tree to locate `scripts/bm_utils/`, so they
 can be run from anywhere.
 
 
-## Data availability and how to get the data into this checkout
+## Data availability 
 
 The code lives here; the data live in two public repositories, and `data/deposit/` holds
 the manifest and the download script that tie them to this checkout:
