@@ -1,5 +1,5 @@
 # Pinned to the environment used for the manuscript.
-# Tested on Python 3.11, macOS 14 / Linux x86_64.
+# Tested on Python 3.12, macOS 14 / Linux x86_64.
 
 # Core data + analysis
 pandas==2.3.3
