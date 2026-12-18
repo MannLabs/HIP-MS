@@ -1,0 +1,61 @@
+{
+  "title": "HIP-MS: analysis code for \"An ultra-high-throughput sensitive and versatile affinity enrichment platform for static and dynamic interactome profiling\"",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Grauvogel, Louisa",
+      "orcid": "0009-0001-9460-0810",
+      "affiliation": "Max Planck Institute of Biochemistry, Martinsried, Germany"
+    },
+    {
+      "name": "Zollbrecht, Elisabeth",
+      "affiliation": "Max Planck Institute of Biochemistry, Martinsried, Germany"
+    },
+    {
+      "name": "Heymann, Tim",
+      "affiliation": "Max Planck Institute of Biochemistry, Martinsried, Germany"
+    },
+    {
+      "name": "Wallmann, Georg",
+      "affiliation": "Max Planck Institute of Biochemistry, Martinsried, Germany"
+    },
+    {
+      "name": "Brennsteiner, Vincenth",
+      "affiliation": "Max Planck Institute of Biochemistry, Martinsried, Germany"
+    },
+    {
+      "name": "Pensl, Christian",
+      "affiliation": "Max Planck Institute of Biochemistry, Martinsried, Germany"
+    },
+    {
+      "name": "Basquin, Jérôme",
+      "affiliation": "Max Planck Institute of Biochemistry, Martinsried, Germany"
+    },
+    {
+      "name": "Glassman, Caleb R.",
+      "affiliation": "Department of Genetics, Harvard Medical School; Division of Genetics, Brigham and Women's Hospital; Howard Hughes Medical Institute, Boston, MA, USA"
+    },
+    {
+      "name": "Michaelis, André Clemens",
+      "affiliation": "Max Planck Institute of Biochemistry, Martinsried, Germany"
+    },
+    {
+      "name": "Elledge, Stephen J.",
+      "affiliation": "Department of Genetics, Harvard Medical School; Division of Genetics, Brigham and Women's Hospital; Howard Hughes Medical Institute, Boston, MA, USA"
+    },
+    {
+      "name": "Mann, Matthias",
+      "affiliation": "Max Planck Institute of Biochemistry, Martinsried, Germany"
+    }
+  ],
+  "description": "<p>Analysis code accompanying the manuscript \"An ultra-high-throughput sensitive and versatile affinity enrichment platform for static and dynamic interactome profiling\" (HIP-MS): figure and pipeline notebooks with their generators, the bm_utils helper package, sample maps, reference annotation caches and per-panel source data.</p><p>The processed data the notebooks read are deposited on Zenodo (<a href=\"https://doi.org/10.5281/zenodo.25377215\">10.5281/zenodo.25377215</a>); raw mass spectrometry data and search outputs are at ProteomeXchange/PRIDE (PXD086982).</p>",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25377215",
+      "relation": "requires",
+      "resource_type": "dataset"
+    }
+  ],
+  "access_right": "open"
+}
