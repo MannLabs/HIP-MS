@@ -1,0 +1,8 @@
+family,n_proteins,median_completeness_pct,n_enriched_any_bait_all50,max_baits_all50,n_enriched_any_bait_curated25,max_baits_curated25
+keratin,40,20.625,10,2,7,2
+tubulin,12,99.375,1,1,0,0
+actin,1,53.75,0,0,0,0
+ribosomal,77,100.0,61,4,0,0
+HSP70/90,16,98.54166666666666,7,2,1,1
+EF1/EF2,6,99.58333333333334,0,0,0,0
+14-3-3,6,100.0,0,0,0,0

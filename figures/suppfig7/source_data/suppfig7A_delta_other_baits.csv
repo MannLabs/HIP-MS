@@ -1,0 +1,233 @@
+bait,stage,partner,timepoint,delta_log2_rapa_minus_dmso,rapa_wells_detected,dmso_wells_detected,detection_driven
+ALFA-ATG101,Initiation (ULK1 cpx),ATG13,0.25h,4.0229,2,1,True
+ALFA-ATG101,Initiation (ULK1 cpx),ATG13,0.5h,0.024,1,0,True
+ALFA-ATG101,Initiation (ULK1 cpx),ATG13,2h,-3.9965,1,2,True
+ALFA-ATG101,Initiation (ULK1 cpx),ATG13,4h,4.1369,4,2,True
+ALFA-ATG101,Initiation (ULK1 cpx),RB1CC1,0.25h,-0.0247,0,0,True
+ALFA-ATG101,Initiation (ULK1 cpx),RB1CC1,0.5h,1.0559,4,4,False
+ALFA-ATG101,Initiation (ULK1 cpx),RB1CC1,2h,-0.6406,4,4,False
+ALFA-ATG101,Initiation (ULK1 cpx),RB1CC1,4h,0.2564,4,4,False
+ALFA-ATG13,Initiation (ULK1 cpx),ATG101,0.25h,-0.0247,0,0,True
+ALFA-ATG13,Initiation (ULK1 cpx),ATG101,0.5h,0.1741,2,2,True
+ALFA-ATG13,Initiation (ULK1 cpx),ATG101,2h,-9.453,1,4,True
+ALFA-ATG13,Initiation (ULK1 cpx),ATG101,4h,-0.223,2,2,True
+ALFA-ATG13,Initiation (ULK1 cpx),RB1CC1,0.25h,-0.0247,1,1,True
+ALFA-ATG13,Initiation (ULK1 cpx),RB1CC1,0.5h,0.024,0,1,True
+ALFA-ATG13,Initiation (ULK1 cpx),RB1CC1,2h,-8.5674,2,3,True
+ALFA-ATG13,Initiation (ULK1 cpx),RB1CC1,4h,7.9437,3,2,True
+ALFA-ATG13,Initiation (ULK1 cpx),ULK1,0.25h,-3.8256,2,3,True
+ALFA-ATG13,Initiation (ULK1 cpx),ULK1,0.5h,7.3443,4,1,True
+ALFA-ATG13,Initiation (ULK1 cpx),ULK1,2h,-0.3471,4,4,False
+ALFA-ATG13,Initiation (ULK1 cpx),ULK1,4h,-0.2483,4,4,False
+ALFA-FIP200-NTD,Initiation (ULK1 cpx),ATG101,0.25h,-4.0595,0,2,True
+ALFA-FIP200-NTD,Initiation (ULK1 cpx),ATG101,0.5h,0.024,1,0,True
+ALFA-FIP200-NTD,Initiation (ULK1 cpx),ATG101,2h,-8.7744,1,3,True
+ALFA-FIP200-NTD,Initiation (ULK1 cpx),ATG101,4h,0.1059,1,1,True
+ALFA-FIP200-NTD,Initiation (ULK1 cpx),ATG13,0.25h,7.6964,3,1,True
+ALFA-FIP200-NTD,Initiation (ULK1 cpx),ATG13,0.5h,-0.1386,2,2,True
+ALFA-FIP200-NTD,Initiation (ULK1 cpx),ATG13,2h,-0.6247,3,4,False
+ALFA-FIP200-NTD,Initiation (ULK1 cpx),ATG13,4h,0.1714,4,4,False
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),ATG101,0.25h,-0.8886,3,4,False
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),ATG101,0.5h,-0.0925,4,4,False
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),ATG101,2h,0.4576,4,4,False
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),ATG101,4h,-11.0713,0,4,True
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),ATG13,0.25h,3.6834,2,0,True
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),ATG13,0.5h,0.024,1,1,True
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),ATG13,2h,-8.6349,0,4,True
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),ATG13,4h,4.3953,2,1,True
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),RB1CC1,0.25h,-4.9467,2,3,True
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),RB1CC1,0.5h,0.024,0,1,True
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),RB1CC1,2h,-3.6581,3,4,False
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),RB1CC1,4h,4.0095,2,1,True
+ATG101-ALFA,Initiation (ULK1 cpx),ATG13,0.25h,-4.1728,2,3,True
+ATG101-ALFA,Initiation (ULK1 cpx),ATG13,0.5h,3.8848,2,0,True
+ATG101-ALFA,Initiation (ULK1 cpx),ATG13,2h,-0.0773,4,3,False
+ATG101-ALFA,Initiation (ULK1 cpx),ATG13,4h,-0.1963,4,4,False
+ATG101-ALFA,Initiation (ULK1 cpx),RB1CC1,0.25h,-0.0247,0,1,True
+ATG101-ALFA,Initiation (ULK1 cpx),RB1CC1,0.5h,0.024,1,1,True
+ATG101-ALFA,Initiation (ULK1 cpx),RB1CC1,2h,3.3931,3,3,False
+ATG101-ALFA,Initiation (ULK1 cpx),RB1CC1,4h,-4.6401,1,2,True
+ATG13-ALFA,Initiation (ULK1 cpx),ATG101,0.25h,-0.0247,0,1,True
+ATG13-ALFA,Initiation (ULK1 cpx),ATG101,0.5h,3.8484,2,1,True
+ATG13-ALFA,Initiation (ULK1 cpx),ATG101,2h,0.3093,4,4,False
+ATG13-ALFA,Initiation (ULK1 cpx),ATG101,4h,0.1041,4,4,False
+ATG13-ALFA,Initiation (ULK1 cpx),RB1CC1,0.25h,3.6797,3,3,False
+ATG13-ALFA,Initiation (ULK1 cpx),RB1CC1,0.5h,7.4219,4,2,True
+ATG13-ALFA,Initiation (ULK1 cpx),RB1CC1,2h,-0.3702,4,4,False
+ATG13-ALFA,Initiation (ULK1 cpx),RB1CC1,4h,4.0357,4,4,False
+ATG13-ALFA,Initiation (ULK1 cpx),ULK1,0.25h,0.607,3,4,False
+ATG13-ALFA,Initiation (ULK1 cpx),ULK1,0.5h,-4.395,2,4,True
+ATG13-ALFA,Initiation (ULK1 cpx),ULK1,2h,0.163,4,4,False
+ATG13-ALFA,Initiation (ULK1 cpx),ULK1,4h,0.0956,4,4,False
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ATG101,0.25h,-3.8813,0,2,True
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ATG101,0.5h,0.024,0,1,True
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ATG101,2h,-0.1626,3,4,False
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ATG101,4h,4.9584,3,2,True
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ATG13,0.25h,-0.2186,4,4,False
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ATG13,0.5h,-3.857,1,2,True
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ATG13,2h,0.2917,4,4,False
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ATG13,4h,0.0035,4,4,False
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ULK1,0.25h,6.5477,3,1,True
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ULK1,0.5h,-3.4222,0,2,True
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ULK1,2h,4.6708,3,2,True
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),ULK1,4h,-0.1351,3,4,False
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),ATG101,0.25h,-4.6704,1,2,True
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),ATG101,0.5h,0.024,1,1,True
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),ATG101,2h,0.3953,3,3,False
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),ATG101,4h,0.1059,0,1,True
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),ATG13,0.25h,-4.0826,1,2,True
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),ATG13,0.5h,0.024,1,1,True
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),ATG13,2h,0.2169,4,4,False
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),ATG13,4h,-0.3669,3,3,False
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),RB1CC1,0.25h,-12.4126,2,3,True
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),RB1CC1,0.5h,3.8787,2,0,True
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),RB1CC1,2h,0.0258,4,4,False
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),RB1CC1,4h,0.256,3,3,False
+ALFA-ATG14,Nucleation (PI3K-III),BECN1,0.25h,-0.0247,0,1,True
+ALFA-ATG14,Nucleation (PI3K-III),BECN1,0.5h,-6.0932,2,3,True
+ALFA-ATG14,Nucleation (PI3K-III),BECN1,2h,-0.3465,4,4,False
+ALFA-ATG14,Nucleation (PI3K-III),BECN1,4h,0.446,4,4,False
+ALFA-ATG14,Nucleation (PI3K-III),PIK3R4,0.25h,-1.7573,0,2,True
+ALFA-ATG14,Nucleation (PI3K-III),PIK3R4,0.5h,1.0485,3,2,True
+ALFA-ATG14,Nucleation (PI3K-III),PIK3R4,2h,0.2083,1,1,True
+ALFA-ATG14,Nucleation (PI3K-III),PIK3R4,4h,2.9939,3,2,True
+ALFA-BECN1,Nucleation (PI3K-III),ATG14,0.25h,0.3147,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),ATG14,0.5h,-0.1519,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),ATG14,2h,-0.3215,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),ATG14,4h,-0.0533,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),PIK3C3,0.25h,-2.4444,1,2,True
+ALFA-BECN1,Nucleation (PI3K-III),PIK3C3,0.5h,0.024,0,1,True
+ALFA-BECN1,Nucleation (PI3K-III),PIK3C3,2h,-3.6168,2,3,True
+ALFA-BECN1,Nucleation (PI3K-III),PIK3C3,4h,-0.2975,4,3,False
+ALFA-BECN1,Nucleation (PI3K-III),PIK3R4,0.25h,0.0622,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),PIK3R4,0.5h,-0.1955,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),PIK3R4,2h,-0.0751,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),PIK3R4,4h,-0.3788,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),UVRAG,0.25h,0.0456,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),UVRAG,0.5h,-0.25,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),UVRAG,2h,-0.5077,4,4,False
+ALFA-BECN1,Nucleation (PI3K-III),UVRAG,4h,-0.1974,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),BECN1,0.25h,0.0487,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),BECN1,0.5h,-0.0751,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),BECN1,2h,-0.2587,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),BECN1,4h,-0.0619,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),PIK3C3,0.25h,-3.3249,2,3,True
+ATG14-ALFA,Nucleation (PI3K-III),PIK3C3,0.5h,3.0074,2,1,True
+ATG14-ALFA,Nucleation (PI3K-III),PIK3C3,2h,-0.3464,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),PIK3C3,4h,-0.0953,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),PIK3R4,0.25h,-0.0291,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),PIK3R4,0.5h,-0.533,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),PIK3R4,2h,-0.1664,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),PIK3R4,4h,-0.3658,4,4,False
+ATG14-ALFA,Nucleation (PI3K-III),UVRAG,0.25h,-0.0247,0,0,True
+ATG14-ALFA,Nucleation (PI3K-III),UVRAG,0.5h,0.024,0,0,True
+ATG14-ALFA,Nucleation (PI3K-III),UVRAG,2h,1.313,3,3,False
+ATG14-ALFA,Nucleation (PI3K-III),UVRAG,4h,-4.7252,2,3,True
+BECN1-ALFA,Nucleation (PI3K-III),ATG14,0.25h,-0.3568,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),ATG14,0.5h,-0.2208,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),ATG14,2h,-0.3495,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),ATG14,4h,-0.2604,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),PIK3C3,0.25h,-0.0247,1,0,True
+BECN1-ALFA,Nucleation (PI3K-III),PIK3C3,0.5h,2.9216,2,1,True
+BECN1-ALFA,Nucleation (PI3K-III),PIK3C3,2h,0.6922,4,3,False
+BECN1-ALFA,Nucleation (PI3K-III),PIK3C3,4h,3.0996,3,2,True
+BECN1-ALFA,Nucleation (PI3K-III),PIK3R4,0.25h,-0.1166,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),PIK3R4,0.5h,0.0609,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),PIK3R4,2h,-0.2054,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),PIK3R4,4h,-0.1099,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),UVRAG,0.25h,-0.243,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),UVRAG,0.5h,-0.1759,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),UVRAG,2h,-0.4755,4,4,False
+BECN1-ALFA,Nucleation (PI3K-III),UVRAG,4h,-0.3352,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),ATG14,0.25h,0.1591,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),ATG14,0.5h,0.0211,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),ATG14,2h,-0.292,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),ATG14,4h,0.0245,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),PIK3C3,0.25h,-2.7776,2,3,True
+BECN1-ALFA†,Nucleation (PI3K-III),PIK3C3,0.5h,0.024,0,0,True
+BECN1-ALFA†,Nucleation (PI3K-III),PIK3C3,2h,0.0963,3,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),PIK3C3,4h,-0.9492,3,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),PIK3R4,0.25h,0.324,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),PIK3R4,0.5h,-0.0616,3,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),PIK3R4,2h,-0.3797,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),PIK3R4,4h,0.0597,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),UVRAG,0.25h,0.2241,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),UVRAG,0.5h,-0.294,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),UVRAG,2h,-0.3284,4,4,False
+BECN1-ALFA†,Nucleation (PI3K-III),UVRAG,4h,-0.22,4,4,False
+ALFA-WIPI2,Elongation (ATG12/WIPI),ATG16L1,0.25h,-0.8709,0,2,True
+ALFA-WIPI2,Elongation (ATG12/WIPI),ATG16L1,0.5h,-1.0954,0,2,True
+ALFA-WIPI2,Elongation (ATG12/WIPI),ATG16L1,2h,-0.1891,4,4,False
+ALFA-WIPI2,Elongation (ATG12/WIPI),ATG16L1,4h,0.0018,4,4,False
+ALFA-WIPI2,Elongation (ATG12/WIPI),ATG7,0.25h,-0.0247,0,0,True
+ALFA-WIPI2,Elongation (ATG12/WIPI),ATG7,0.5h,3.0605,2,0,True
+ALFA-WIPI2,Elongation (ATG12/WIPI),ATG7,2h,-2.5851,2,4,True
+ALFA-WIPI2,Elongation (ATG12/WIPI),ATG7,4h,-0.7572,3,3,False
+ALFA-WIPI2,Elongation (ATG12/WIPI),WDR45,0.25h,-0.0247,1,0,True
+ALFA-WIPI2,Elongation (ATG12/WIPI),WDR45,0.5h,0.024,0,0,True
+ALFA-WIPI2,Elongation (ATG12/WIPI),WDR45,2h,0.1473,4,4,False
+ALFA-WIPI2,Elongation (ATG12/WIPI),WDR45,4h,-0.235,3,3,False
+WIPI2-ALFA,Elongation (ATG12/WIPI),ATG16L1,0.25h,-0.0247,1,0,True
+WIPI2-ALFA,Elongation (ATG12/WIPI),ATG16L1,0.5h,0.7043,2,1,True
+WIPI2-ALFA,Elongation (ATG12/WIPI),ATG16L1,2h,0.2582,4,4,False
+WIPI2-ALFA,Elongation (ATG12/WIPI),ATG16L1,4h,0.5374,4,4,False
+WIPI2-ALFA,Elongation (ATG12/WIPI),ATG7,0.25h,-0.0247,0,0,True
+WIPI2-ALFA,Elongation (ATG12/WIPI),ATG7,0.5h,-3.2701,1,2,True
+WIPI2-ALFA,Elongation (ATG12/WIPI),ATG7,2h,0.0595,4,3,False
+WIPI2-ALFA,Elongation (ATG12/WIPI),ATG7,4h,-3.0973,1,2,True
+WIPI2-ALFA,Elongation (ATG12/WIPI),WDR45,0.25h,-0.0247,0,0,True
+WIPI2-ALFA,Elongation (ATG12/WIPI),WDR45,0.5h,0.024,0,0,True
+WIPI2-ALFA,Elongation (ATG12/WIPI),WDR45,2h,-0.0622,4,4,False
+WIPI2-ALFA,Elongation (ATG12/WIPI),WDR45,4h,-0.2285,4,3,False
+ALFA-ATG4B,LC3 conjugation,ATG4C,0.25h,-0.0247,0,0,True
+ALFA-ATG4B,LC3 conjugation,ATG4C,0.5h,0.024,0,0,True
+ALFA-ATG4B,LC3 conjugation,ATG4C,2h,0.2083,2,0,True
+ALFA-ATG4B,LC3 conjugation,ATG4C,4h,-0.0488,3,2,True
+ALFA-ATG4B,LC3 conjugation,GABARAPL2,0.25h,-0.1929,3,4,False
+ALFA-ATG4B,LC3 conjugation,GABARAPL2,0.5h,-0.1425,4,3,False
+ALFA-ATG4B,LC3 conjugation,GABARAPL2,2h,0.0253,4,4,False
+ALFA-ATG4B,LC3 conjugation,GABARAPL2,4h,0.1626,4,4,False
+ALFA-LC3B,LC3 conjugation,ATG3,0.25h,0.2586,4,4,False
+ALFA-LC3B,LC3 conjugation,ATG3,0.5h,0.1006,4,4,False
+ALFA-LC3B,LC3 conjugation,ATG3,2h,-0.8598,4,4,False
+ALFA-LC3B,LC3 conjugation,ATG3,4h,-0.4757,4,4,False
+ALFA-LC3B,LC3 conjugation,ATG4B,0.25h,-0.0247,0,0,True
+ALFA-LC3B,LC3 conjugation,ATG4B,0.5h,-3.7173,0,2,True
+ALFA-LC3B,LC3 conjugation,ATG4B,2h,-0.8855,3,4,False
+ALFA-LC3B,LC3 conjugation,ATG4B,4h,-4.1857,2,4,True
+ALFA-LC3B,LC3 conjugation,GABARAPL2,0.25h,0.2982,4,3,False
+ALFA-LC3B,LC3 conjugation,GABARAPL2,0.5h,-0.2752,3,4,False
+ALFA-LC3B,LC3 conjugation,GABARAPL2,2h,-0.576,4,4,False
+ALFA-LC3B,LC3 conjugation,GABARAPL2,4h,-0.0643,4,4,False
+ALFA-LC3B,LC3 conjugation,MAP1LC3A,0.25h,0.0097,4,4,False
+ALFA-LC3B,LC3 conjugation,MAP1LC3A,0.5h,-1.7134,1,2,True
+ALFA-LC3B,LC3 conjugation,MAP1LC3A,2h,-0.7564,4,4,False
+ALFA-LC3B,LC3 conjugation,MAP1LC3A,4h,-0.307,4,4,False
+ATG4B-ALFA,LC3 conjugation,GABARAPL2,0.25h,-0.3171,2,2,True
+ATG4B-ALFA,LC3 conjugation,GABARAPL2,0.5h,-0.2595,4,4,False
+ATG4B-ALFA,LC3 conjugation,GABARAPL2,2h,-0.3894,3,4,False
+ATG4B-ALFA,LC3 conjugation,GABARAPL2,4h,0.0916,4,4,False
+LC3B-ALFA,LC3 conjugation,ATG4B,0.25h,-0.0247,0,0,True
+LC3B-ALFA,LC3 conjugation,ATG4B,0.5h,0.024,0,1,True
+LC3B-ALFA,LC3 conjugation,ATG4B,2h,-8.386,0,3,True
+LC3B-ALFA,LC3 conjugation,ATG4B,4h,0.1059,1,1,True
+LC3B-ALFA,LC3 conjugation,GABARAPL2,0.25h,0.6163,3,2,True
+LC3B-ALFA,LC3 conjugation,GABARAPL2,0.5h,-0.2324,3,4,False
+LC3B-ALFA,LC3 conjugation,GABARAPL2,2h,0.3923,4,3,False
+LC3B-ALFA,LC3 conjugation,GABARAPL2,4h,0.0444,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1H1,0.25h,-0.2069,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1H1,0.5h,0.0172,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1H1,2h,0.023,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1H1,4h,-0.012,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1I2,0.25h,-0.0783,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1I2,0.5h,-0.4353,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1I2,2h,-0.2625,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1I2,4h,-0.1731,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1LI1,0.25h,-1.358,2,4,True
+DYNLL1-ALFA,Transport (dynein),DYNC1LI1,0.5h,-0.0923,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1LI1,2h,0.3261,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNC1LI1,4h,0.3364,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNLL2,0.25h,0.3135,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNLL2,0.5h,-0.8377,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNLL2,2h,-0.6328,4,4,False
+DYNLL1-ALFA,Transport (dynein),DYNLL2,4h,0.1623,4,4,False

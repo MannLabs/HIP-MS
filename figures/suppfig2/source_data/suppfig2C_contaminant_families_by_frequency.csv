@@ -1,0 +1,17 @@
+family,n_baits_enriched,n_protein_groups,family_size
+14-3-3,0,6,6
+EF1/EF2,0,6,6
+actin,0,1,1
+tubulin,0,11,12
+tubulin,1,1,12
+HSP70/90,0,9,16
+HSP70/90,1,6,16
+HSP70/90,2,1,16
+keratin,0,30,40
+keratin,1,9,40
+keratin,2,1,40
+ribosomal,0,16,77
+ribosomal,1,1,77
+ribosomal,2,14,77
+ribosomal,3,45,77
+ribosomal,4,1,77

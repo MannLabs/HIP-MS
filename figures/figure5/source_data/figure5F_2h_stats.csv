@@ -1,0 +1,7 @@
+stage,bait,timepoint,n_proteins,n_enriched,median_abs_dev,r_enriched,r_all,n_stage_partners
+mTOR inhibition,MLST8-ALFA,2h,4415,466,0.276,0.872,0.846,4
+Initiation (ULK1 cpx),ATG13-ALFA,2h,4415,672,0.243,0.886,0.885,3
+Nucleation (PI3K-III),ALFA-BECN1,2h,4415,80,0.431,0.887,0.728,4
+Elongation (ATG12/WIPI),ALFA-WIPI2,2h,4415,421,0.242,0.811,0.831,4
+LC3 conjugation,ALFA-ATG4B,2h,4415,26,0.209,0.899,0.663,5
+Transport (dynein),DYNLL1-ALFA,2h,4415,126,0.268,0.965,0.811,4

@@ -1,0 +1,31 @@
+# Pinned to the environment used for the manuscript.
+# Tested on Python 3.11, macOS 14 / Linux x86_64.
+
+# Core data + analysis
+pandas==2.3.3
+numpy==1.26.4
+scipy==1.15.3
+statsmodels==0.14.5
+scikit-learn==1.5.1
+pyarrow==22.0.0
+
+# Single-cell / proteomics data structures + quant
+anndata==0.11.1
+alphabase==1.8.1        # required by alphapepttools 0.2.0 (io module); newer than the transitive default
+directlfq==0.3.3
+
+# Mann lab package for empirical-Bayes DE (renamed from alphatools)
+# (https://github.com/MannLabs/alphatools)
+alphapepttools==0.2.0
+inmoose==0.8.1          # limma eBayes backend used by alphapepttools.tl.diff_exp_ebayes
+
+# Plotting
+matplotlib==3.10.0
+seaborn==0.13.2
+matplotlib-venn==1.1.2
+adjustText==1.3.0
+PyMuPDF==1.26.7
+
+# Notebook tooling (needed for builder scripts and nbconvert)
+nbformat==5.10.4
+jupyter

@@ -1,0 +1,21 @@
+study,year,throughput_spd,input_ug_per_pulldown,expression_system,input_mg_per_pulldown,fold_sensitivity_vs_Gavin2006
+Gavin et al. 2006,2006,8,25000.0,stable,25.0,1.0
+Krogan et al. 2006,2006,6,15000.0,stable,15.0,1.6666666666666667
+Hubner et al. 2010,2010,11,10000.0,stable,10.0,2.5
+Jäger et al. 2011,2011,12,3000.0,transient,3.0,8.333333333333334
+Smits et al. 2013,2013,10,1000.0,stable,1.0,25.0
+Keilhauer et al. 2015,2015,11,5000.0,stable,5.0,5.0
+Hein et al. 2015,2015,15,4000.0,stable,4.0,6.25
+Huttlin et al. 2015 (BioPlex 1.0),2015,21,5000.0,stable,5.0,5.0
+Huttlin et al. 2017 (BioPlex 2.0),2017,21,5000.0,stable,5.0,5.0
+Furlan et al. 2019 (on-chip),2019,24,4.0,stable,0.004,6250.0
+Gordon et al. 2020,2020,20,2000.0,transient,2.0,12.5
+Stukalov et al. 2021,2021,15,3000.0,stable,3.0,8.333333333333334
+BioPlex 3.0 (Huttlin et al. 2021),2021,20,5000.0,stable,5.0,5.0
+Cho et al. 2022,2022,60,1500.0,stable,1.5,16.666666666666668
+Michaelis et al. 2023,2023,60,425.0,stable,0.425,58.8235294117647
+Huuskonen et al. 2024,2024,60,15000.0,stable,15.0,1.6666666666666667
+Frommelt et al. 2024 (DIP-MS),2024,60,60000.0,stable,60.0,0.4166666666666667
+Frommelt et al. 2025 (SLC),2025,10,1000.0,stable,1.0,25.0
+Serrano et al. 2025,2025,178,1000.0,stable,1.0,25.0
+This work,2026,500,1.25,transient,0.00125,20000.0

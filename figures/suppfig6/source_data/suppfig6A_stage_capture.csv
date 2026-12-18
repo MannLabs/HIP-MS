@@ -1,0 +1,23 @@
+bait,stage,bait_log2FC,bait_enriched,stage_partners_enriched,stage_partners_quantified,proteins_enriched
+FKBP1-ALFA,mTOR inhibition,9.54,True,2,4,6
+MLST8-ALFA,mTOR inhibition,17.23,True,3,4,382
+ALFA-ATG101,Initiation (ULK1 cpx),6.61,True,0,3,8
+ALFA-ATG13,Initiation (ULK1 cpx),18.39,True,1,3,88
+ALFA-FIP200-NTD,Initiation (ULK1 cpx),16.37,True,0,3,19
+ALFA-ULK1-EAT,Initiation (ULK1 cpx),17.53,True,0,3,23
+ATG101-ALFA,Initiation (ULK1 cpx),8.07,True,1,3,68
+ATG13-ALFA,Initiation (ULK1 cpx),18.88,True,2,3,525
+FIP200-NTD-ALFA,Initiation (ULK1 cpx),18.54,True,2,3,70
+ULK1-EAT-ALFA,Initiation (ULK1 cpx),18.41,True,2,3,71
+ALFA-ATG14,Nucleation (PI3K-III),0.53,False,0,4,0
+ALFA-BECN1,Nucleation (PI3K-III),18.03,True,2,4,50
+ATG14-ALFA,Nucleation (PI3K-III),19.07,True,1,4,340
+BECN1-ALFA,Nucleation (PI3K-III),18.44,True,2,4,61
+BECN1-ALFA†,Nucleation (PI3K-III),17.95,True,2,4,41
+ALFA-WIPI2,Elongation (ATG12/WIPI),17.94,True,2,4,328
+WIPI2-ALFA,Elongation (ATG12/WIPI),17.16,True,3,4,448
+ALFA-ATG4B,LC3 conjugation,11.2,True,1,5,21
+ALFA-LC3B,LC3 conjugation,,False,2,6,22
+ATG4B-ALFA,LC3 conjugation,0.78,False,0,5,0
+LC3B-ALFA,LC3 conjugation,,False,0,6,1
+DYNLL1-ALFA,Transport (dynein),8.98,True,2,4,108

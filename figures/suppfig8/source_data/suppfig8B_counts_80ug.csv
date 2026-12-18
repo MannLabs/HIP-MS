@@ -1,0 +1,11 @@
+bait,arm,input_ug,n_enriched,subunits_enriched,subunits_quantified
+EXOSC4,stable,80.0,19,9,9
+EMC2,stable,80.0,10,9,9
+TOMM20,stable,80.0,1,0,4
+OST4,stable,80.0,77,6,7
+PSMA3,stable,80.0,21,12,14
+EXOSC4,transient,80.0,16,8,9
+EMC2,transient,80.0,10,9,9
+TOMM20,transient,80.0,2,0,4
+OST4,transient,80.0,124,4,7
+PSMA3,transient,80.0,23,13,14
